@@ -1,0 +1,92 @@
+[
+    {
+        "card": {
+            "easeFactor": 2.5,
+            "id": "fbb31769-c93b-43e4-baea-992e3a75ec10",
+            "interval": 1,
+            "nextReviewDate": "2026-04-10 23:20:03",
+            "repetitions": 0,
+            "word": {
+                "collocation": "search algorithm, sorting algorithm",
+                "description": "Fundamental concept in computer science used to process data",
+                "example": "Sorting numbers requires an efficient algorithm",
+                "id": "104a8aa3-818a-4216-ac95-cf6910bb4ad0",
+                "meaning": "A step-by-step procedure to solve a problem",
+                "note": "Important for coding interviews",
+                "pronunciation": "Algorithm",
+                "relatedWords": [
+                    "data structure",
+                    "complexity",
+                    "logic"
+                ],
+                "wordText": "Algorithm"
+            }
+        },
+        "cardId": "fbb31769-c93b-43e4-baea-992e3a75ec10",
+        "date": "2026-04-10 23:27:54",
+        "id": "6dbadfde-789e-438b-b87d-61acac3eb24d",
+        "rating": "Easy",
+        "responseTime": 0,
+        "userId": "9effd9e4-89d0-4123-860d-d066a4f95621"
+    },
+    {
+        "card": {
+            "easeFactor": 2.5,
+            "id": "9667eb8e-1361-46dd-8f25-b1fca678b193",
+            "interval": 1,
+            "nextReviewDate": "2026-04-10 23:20:33",
+            "repetitions": 0,
+            "word": {
+                "collocation": "REST API, API endpoint",
+                "description": "Used for connecting frontend and backend systems",
+                "example": "The frontend calls the API to get user data",
+                "id": "03369923-a4f8-44bf-b78e-1c1a51434d6d",
+                "meaning": "A set of rules that allows programs to communicate",
+                "note": "Core concept in web development",
+                "pronunciation": "API",
+                "relatedWords": [
+                    "backend",
+                    "request",
+                    "response"
+                ],
+                "wordText": "API"
+            }
+        },
+        "cardId": "9667eb8e-1361-46dd-8f25-b1fca678b193",
+        "date": "2026-04-10 23:27:57",
+        "id": "f8d61248-cb26-403f-b5d1-f2aeb52c9ccf",
+        "rating": "Easy",
+        "responseTime": 0,
+        "userId": "9effd9e4-89d0-4123-860d-d066a4f95621"
+    },
+    {
+        "card": {
+            "easeFactor": 2.5,
+            "id": "0e6e51c6-cdbc-4835-9c14-4d05a23ff289",
+            "interval": 1,
+            "nextReviewDate": "2026-04-10 23:21:31",
+            "repetitions": 0,
+            "word": {
+                "collocation": "relational database, NoSQL database",
+                "description": "Used in applications to persist information",
+                "example": "User data is stored in the database",
+                "id": "0fd20468-583b-468a-86c6-486c948d6f43",
+                "meaning": "A system for storing and managing data",
+                "note": "Essential for backend development",
+                "pronunciation": "Database",
+                "relatedWords": [
+                    "SQL",
+                    "table",
+                    "query"
+                ],
+                "wordText": "Database"
+            }
+        },
+        "cardId": "0e6e51c6-cdbc-4835-9c14-4d05a23ff289",
+        "date": "2026-04-10 23:28:00",
+        "id": "6f8fc2cc-8cec-4f99-8af7-eddc2ae39bd2",
+        "rating": "Easy",
+        "responseTime": 0,
+        "userId": "9effd9e4-89d0-4123-860d-d066a4f95621"
+    }
+]

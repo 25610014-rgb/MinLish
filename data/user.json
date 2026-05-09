@@ -1,0 +1,35 @@
+[
+    {
+        "email": "admin@gmail.com",
+        "estimatedLevel": "Beginner",
+        "flashCardLists": [],
+        "id": "123e4567-e89b-12d3-a456-426614174000",
+        "name": "Admin",
+        "password": "admin",
+        "streak": 0,
+        "target": ""
+    },
+    {
+        "email": "long@gmail.com",
+        "estimatedLevel": "Beginner",
+        "flashCardLists": [
+            {
+                "id": "fb87c2f9-ab27-4f41-92d4-c0f667974c73",
+                "name": "Programming Fundamentals"
+            },
+            {
+                "id": "316fabd7-55cf-444f-948f-010dcf5cbbf5",
+                "name": "IELTS Vocabulary"
+            },
+            {
+                "id": "c04609df-ac52-4982-988b-3a1c61202156",
+                "name": "Daily Conversation"
+            }
+        ],
+        "id": "9effd9e4-89d0-4123-860d-d066a4f95621",
+        "name": "long",
+        "password": "123456",
+        "streak": 0,
+        "target": "TOIEC 500"
+    }
+]

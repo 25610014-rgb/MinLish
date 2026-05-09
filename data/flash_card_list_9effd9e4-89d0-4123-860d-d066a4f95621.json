@@ -1,0 +1,235 @@
+[
+    {
+        "cards": [
+            {
+                "easeFactor": 2.5,
+                "id": "fbb31769-c93b-43e4-baea-992e3a75ec10",
+                "interval": 1,
+                "nextReviewDate": "2026-04-10 23:20:03",
+                "repetitions": 0,
+                "word": {
+                    "collocation": "search algorithm, sorting algorithm",
+                    "description": "Fundamental concept in computer science used to process data",
+                    "example": "Sorting numbers requires an efficient algorithm",
+                    "id": "104a8aa3-818a-4216-ac95-cf6910bb4ad0",
+                    "meaning": "A step-by-step procedure to solve a problem",
+                    "note": "Important for coding interviews",
+                    "pronunciation": "Algorithm",
+                    "relatedWords": [
+                        "data structure",
+                        "complexity",
+                        "logic"
+                    ],
+                    "wordText": "Algorithm"
+                }
+            },
+            {
+                "easeFactor": 2.5,
+                "id": "9667eb8e-1361-46dd-8f25-b1fca678b193",
+                "interval": 1,
+                "nextReviewDate": "2026-04-10 23:20:33",
+                "repetitions": 0,
+                "word": {
+                    "collocation": "REST API, API endpoint",
+                    "description": "Used for connecting frontend and backend systems",
+                    "example": "The frontend calls the API to get user data",
+                    "id": "03369923-a4f8-44bf-b78e-1c1a51434d6d",
+                    "meaning": "A set of rules that allows programs to communicate",
+                    "note": "Core concept in web development",
+                    "pronunciation": "API",
+                    "relatedWords": [
+                        "backend",
+                        "request",
+                        "response"
+                    ],
+                    "wordText": "API"
+                }
+            },
+            {
+                "easeFactor": 2.5,
+                "id": "0e6e51c6-cdbc-4835-9c14-4d05a23ff289",
+                "interval": 1,
+                "nextReviewDate": "2026-04-10 23:21:31",
+                "repetitions": 0,
+                "word": {
+                    "collocation": "relational database, NoSQL database",
+                    "description": "Used in applications to persist information",
+                    "example": "User data is stored in the database",
+                    "id": "0fd20468-583b-468a-86c6-486c948d6f43",
+                    "meaning": "A system for storing and managing data",
+                    "note": "Essential for backend development",
+                    "pronunciation": "Database",
+                    "relatedWords": [
+                        "SQL",
+                        "table",
+                        "query"
+                    ],
+                    "wordText": "Database"
+                }
+            }
+        ],
+        "description": "Core concepts in programming (C++, OOP, Data Structures)",
+        "id": "fb87c2f9-ab27-4f41-92d4-c0f667974c73",
+        "name": "Programming Fundamentals",
+        "tags": [
+            "Programming",
+            "OOP",
+            "DataStructures"
+        ]
+    },
+    {
+        "cards": [
+            {
+                "easeFactor": 2.5,
+                "id": "4193107d-3b9f-456a-8cef-ed7489766503",
+                "interval": 1,
+                "nextReviewDate": "2026-04-10 23:33:49",
+                "repetitions": 0,
+                "word": {
+                    "collocation": "significant change, significant impact",
+                    "description": "Common in academic writing",
+                    "example": "There is a significant increase in population",
+                    "id": "fdf8c788-af63-4b66-bc0b-b19196c62e9e",
+                    "meaning": "Important or noticeable",
+                    "note": "Useful for Task 1 and Task 2",
+                    "pronunciation": "Significant",
+                    "relatedWords": [
+                        "important",
+                        "major",
+                        "notable"
+                    ],
+                    "wordText": "Significant"
+                }
+            },
+            {
+                "easeFactor": 2.5,
+                "id": "af2a72d6-9f07-4305-9069-53ae00713aa0",
+                "interval": 1,
+                "nextReviewDate": "2026-04-10 23:34:20",
+                "repetitions": 0,
+                "word": {
+                    "collocation": "analyze data, analyze trends",
+                    "description": "Often used in essays and reports",
+                    "example": "Students must analyze the data carefully",
+                    "id": "c3d4d376-2970-4eca-bc48-dbbb7aa1bbe9",
+                    "meaning": "To examine something in detail",
+                    "note": "High-frequency academic word",
+                    "pronunciation": "Analyze",
+                    "relatedWords": [
+                        "examine",
+                        "evaluate",
+                        "assess"
+                    ],
+                    "wordText": "Analyze"
+                }
+            },
+            {
+                "easeFactor": 2.5,
+                "id": "f3511a4c-901d-4511-b790-ea729b54e688",
+                "interval": 1,
+                "nextReviewDate": "2026-04-10 23:34:44",
+                "repetitions": 0,
+                "word": {
+                    "collocation": "enhance performance, enhance skills",
+                    "description": "Used in formal writing",
+                    "example": "Technology can enhance learning experiences",
+                    "id": "2abed978-3440-465d-a00f-7e52a3ac0106",
+                    "meaning": "To improve quality or value",
+                    "note": "Good synonym for \"improve\"",
+                    "pronunciation": "Enhance",
+                    "relatedWords": [
+                        "improve",
+                        "boost",
+                        "upgrade"
+                    ],
+                    "wordText": "Enhance"
+                }
+            }
+        ],
+        "description": "Common academic words for IELTS preparation",
+        "id": "316fabd7-55cf-444f-948f-010dcf5cbbf5",
+        "name": "IELTS Vocabulary",
+        "tags": [
+            "IELTS",
+            "Academic",
+            "Vocabulary"
+        ]
+    },
+    {
+        "cards": [
+            {
+                "easeFactor": 2.5,
+                "id": "9bb75328-92a4-433d-97d6-d665c43c5ac4",
+                "interval": 1,
+                "nextReviewDate": "2026-04-10 23:35:09",
+                "repetitions": 0,
+                "word": {
+                    "collocation": "deeply appreciate, appreciate it",
+                    "description": "Used in polite conversations",
+                    "example": "I really appreciate your help",
+                    "id": "7c185888-2c86-48c2-aa9b-e3ce4a58b5d6",
+                    "meaning": "To be thankful or grateful",
+                    "note": "Makes your English sound more natural",
+                    "pronunciation": "Appreciate",
+                    "relatedWords": [
+                        "thank",
+                        "grateful",
+                        "respect"
+                    ],
+                    "wordText": "Appreciate"
+                }
+            },
+            {
+                "easeFactor": 2.5,
+                "id": "e8da4236-8c2e-4602-9802-be2266df7a6b",
+                "interval": 1,
+                "nextReviewDate": "2026-04-10 23:35:43",
+                "repetitions": 0,
+                "word": {
+                    "collocation": "hang out with friends",
+                    "description": "Informal phrase used in daily life",
+                    "example": "Let's hang out this weekend",
+                    "id": "256336f7-9f16-4ce5-8994-ea8bb0fb88a5",
+                    "meaning": "To spend time relaxing with someone",
+                    "note": "Common in spoken English",
+                    "pronunciation": "Hang out",
+                    "relatedWords": [
+                        "relax",
+                        "chill",
+                        "meet"
+                    ],
+                    "wordText": "Hang out"
+                }
+            },
+            {
+                "easeFactor": 2.5,
+                "id": "bc1a93c7-df30-4b4d-884c-b79cdab90267",
+                "interval": 1,
+                "nextReviewDate": "2026-04-10 23:36:09",
+                "repetitions": 0,
+                "word": {
+                    "collocation": "catch up with someone",
+                    "description": "Used when meeting someone after a while",
+                    "example": "We should catch up sometime",
+                    "id": "6481da48-c243-4fb2-b0d8-6c5ba9cb34b4",
+                    "meaning": "To talk and share updates after a long time",
+                    "note": "Very common in conversations",
+                    "pronunciation": "Catch up",
+                    "relatedWords": [
+                        "meet",
+                        "reconnect",
+                        "talk"
+                    ],
+                    "wordText": "Catch up"
+                }
+            }
+        ],
+        "description": "Useful phrases for everyday English communication",
+        "id": "c04609df-ac52-4982-988b-3a1c61202156",
+        "name": "Daily Conversation",
+        "tags": [
+            "Speaking",
+            "Daily"
+        ]
+    }
+]

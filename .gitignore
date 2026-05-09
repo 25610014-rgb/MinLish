@@ -1,0 +1,33 @@
+# --- IDE/Editor Specific ---
+.vscode/
+.vs/
+*.sln
+*.vcxproj
+*.user
+.idea/
+cmake-build-*/
+out/
+build/
+
+# --- Compiled Files & Executables ---
+*.exe
+*.o
+*.obj
+*.out
+*.gch
+*.pdb
+*.ilk
+*.exp
+
+# --- Operating System Files ---
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# --- Project Specific Data ---
+# Giữ lại folder data nhưng bỏ qua các file save tạm nếu cần
+# data/*.json (Bỏ comment nếu bạn muốn chỉ push code, không push data người dùng)
+
+# --- Temporary/Log Files ---
+*.log
+*.tmp
